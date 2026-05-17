@@ -1,4 +1,4 @@
-# @appneural/plugin-sql
+# @appneural/cli-plugin-sql
 
 plugin-sql plugin for APPNEURAL CLI
 
